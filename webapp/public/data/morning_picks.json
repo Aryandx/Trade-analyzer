@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T11:12",
+  "generated_at": "2026-11-30T11:42",
   "capital": 32000,
   "weekly_goal": 4000,
   "week_banked": -493,
@@ -29,7 +29,7 @@
       "profit_at_tgt": 645.33,
       "breakout_type": "CONSOLIDATION",
       "sector": "Auto",
-      "sector_mom": 0.76,
+      "sector_mom": 0.8,
       "reasons": [
         "ADX 29 \u2014 trend building",
         "Price > EMA20 > EMA50 \u2014 bullish structure intact",
@@ -42,6 +42,37 @@
       "expected_value": 331.12,
       "tier_scores": {
         "trend": 6.5,
+        "catalyst": 7.5,
+        "context": 6.0
+      }
+    },
+    {
+      "symbol": "BPCL.NS",
+      "price": 315.25,
+      "score": 71,
+      "entry_low": 314.3,
+      "entry_high": 316.2,
+      "day_target": 327.86,
+      "day_target_pct": 4.0,
+      "rsi": 62.18,
+      "adx": 26.04,
+      "shares": 51,
+      "profit_at_tgt": 643.11,
+      "breakout_type": "CONSOLIDATION",
+      "sector": "Energy Downstream",
+      "sector_mom": 0.52,
+      "reasons": [
+        "ADX 26 \u2014 trend building",
+        "Base breakout (7.5% range) with volume",
+        "Volume surge \u2014 institutional participation confirmed",
+        "MACD bullish and accelerating",
+        "Supertrend bullish \u2014 price above rising ATR band"
+      ],
+      "intraday_stop": 310.99,
+      "win_prob": 0.63,
+      "expected_value": 324.6,
+      "tier_scores": {
+        "trend": 5.0,
         "catalyst": 7.5,
         "context": 6.0
       }
@@ -60,7 +91,7 @@
       "profit_at_tgt": 535.45,
       "breakout_type": "EMA_CROSS",
       "sector": "Pharma",
-      "sector_mom": 0.59,
+      "sector_mom": 0.76,
       "reasons": [
         "ADX 35 \u2014 strong directional trend",
         "Price > EMA20 > EMA50 \u2014 bullish structure intact",
@@ -71,37 +102,6 @@
       "intraday_stop": 2631.8,
       "win_prob": 0.62,
       "expected_value": 247.4,
-      "tier_scores": {
-        "trend": 4.5,
-        "catalyst": 7.5,
-        "context": 6.0
-      }
-    },
-    {
-      "symbol": "ASHOKLEY.NS",
-      "price": 173.9,
-      "score": 69,
-      "entry_low": 173.38,
-      "entry_high": 174.42,
-      "day_target": 180.86,
-      "day_target_pct": 4.0,
-      "rsi": 75.0,
-      "adx": 40.1,
-      "shares": 87,
-      "profit_at_tgt": 605.52,
-      "breakout_type": "CONSOLIDATION",
-      "sector": "Auto",
-      "sector_mom": 0.76,
-      "reasons": [
-        "ADX 40 \u2014 strong directional trend",
-        "Price > EMA20 > EMA50 \u2014 bullish structure intact",
-        "Base breakout (9.4% range) with volume",
-        "Volume surge \u2014 institutional participation confirmed",
-        "MACD bullish and accelerating"
-      ],
-      "intraday_stop": 171.23,
-      "win_prob": 0.62,
-      "expected_value": 289.0,
       "tier_scores": {
         "trend": 4.5,
         "catalyst": 7.5,
