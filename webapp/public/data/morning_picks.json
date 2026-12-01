@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:11",
+  "generated_at": "2026-12-01T09:16",
   "capital": 32000,
   "weekly_goal": 4000,
   "week_banked": -493,
@@ -47,65 +47,65 @@
       }
     },
     {
-      "symbol": "PRESTIGE.NS",
-      "price": 1625.0,
-      "score": 69,
-      "entry_low": 1620.12,
-      "entry_high": 1629.87,
-      "day_target": 1690.0,
+      "symbol": "BPCL.NS",
+      "price": 315.25,
+      "score": 67,
+      "entry_low": 314.3,
+      "entry_high": 316.2,
+      "day_target": 327.86,
       "day_target_pct": 4.0,
-      "rsi": 65.06,
-      "adx": 22.11,
-      "shares": 9,
-      "profit_at_tgt": 585.0,
-      "breakout_type": "EMA_CROSS",
-      "sector": "Realty",
-      "sector_mom": 1.87,
-      "reasons": [
-        "ADX 22 \u2014 trend building",
-        "Price > EMA20 > EMA50 \u2014 bullish structure intact",
-        "EMA20 crossed above EMA50 \u2014 fresh momentum shift",
-        "Volume surge \u2014 institutional participation confirmed",
-        "MACD bullish and accelerating"
-      ],
-      "intraday_stop": 1599.03,
-      "win_prob": 0.62,
-      "expected_value": 275.68,
-      "tier_scores": {
-        "trend": 3.5,
-        "catalyst": 7.5,
-        "context": 7.0
-      }
-    },
-    {
-      "symbol": "OBEROIRLTY.NS",
-      "price": 1744.3,
-      "score": 69,
-      "entry_low": 1739.07,
-      "entry_high": 1749.53,
-      "day_target": 1814.07,
-      "day_target_pct": 4.0,
-      "rsi": 56.26,
-      "adx": 25.83,
-      "shares": 9,
-      "profit_at_tgt": 627.93,
-      "breakout_type": null,
-      "sector": "Realty",
-      "sector_mom": 1.87,
+      "rsi": 62.18,
+      "adx": 26.04,
+      "shares": 49,
+      "profit_at_tgt": 617.89,
+      "breakout_type": "CONSOLIDATION",
+      "sector": "",
+      "sector_mom": 0.0,
       "reasons": [
         "ADX 26 \u2014 trend building",
-        "RSI 56 \u2014 ideal momentum zone, room to extend",
+        "Base breakout (7.5% range) with volume",
         "Volume surge \u2014 institutional participation confirmed",
         "MACD bullish and accelerating",
         "Supertrend bullish \u2014 price above rising ATR band"
       ],
-      "intraday_stop": 1720.16,
-      "win_prob": 0.62,
-      "expected_value": 308.62,
+      "intraday_stop": 310.99,
+      "win_prob": 0.61,
+      "expected_value": 299.31,
       "tier_scores": {
-        "trend": 6.5,
-        "catalyst": 4.5,
-        "context": 7.0
+        "trend": 5.0,
+        "catalyst": 7.5,
+        "context": 5.0
+      }
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "price": 962.3,
+      "score": 67,
+      "entry_low": 959.41,
+      "entry_high": 965.19,
+      "day_target": 1000.79,
+      "day_target_pct": 4.0,
+      "rsi": 63.07,
+      "adx": 24.6,
+      "shares": 16,
+      "profit_at_tgt": 615.84,
+      "breakout_type": "CONSOLIDATION",
+      "sector": "Metals",
+      "sector_mom": 0.37,
+      "reasons": [
+        "ADX 25 \u2014 trend building",
+        "Base breakout (9.9% range) with volume",
+        "Volume surge \u2014 institutional participation confirmed",
+        "MACD bullish and accelerating",
+        "Supertrend bullish \u2014 price above rising ATR band"
+      ],
+      "intraday_stop": 949.27,
+      "win_prob": 0.61,
+      "expected_value": 298.15,
+      "tier_scores": {
+        "trend": 5.0,
+        "catalyst": 7.5,
+        "context": 5.0
       }
     }
   ]
